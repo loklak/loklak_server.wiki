@@ -21,7 +21,7 @@ Cool it works but there is a java.exe window with the logfile in it, will look i
 
 Also I reduced the memory settings in the loklak_server\bin\start.bat file as well.
 ```
-START java -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
+START /b java -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
 echo "loklak server started at port 9000, open your browser at http://localhost:9000"
 ```
 
