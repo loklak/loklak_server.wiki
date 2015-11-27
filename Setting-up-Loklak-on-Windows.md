@@ -1,0 +1,40 @@
+Cloned fresh install of a runed Loklak build from Linux box. Will provide link later on.
+
+Remove all Java from PC. Download java from [here](http://download.cnet.com/Java-Development-Kit-32-bit/3000-2218_4-12091.html)
+
+Install Cnet.com download of java. Ignore the OS out of date messages 
+As per solution [here](http://stackoverflow.com/questions/18123144/missing-server-jvm-java-jre7-bin-server-jvm-dll)
+
+1. After that go to `C:\Program Files\Java\jre1.8.0_66\bin`
+2. Here create an folder called "Server" (without " ")
+3. Now go into the `C:\Program Files\Java\jre1.8.0_66\bin\client` folder
+4. COPY all data of this folder into the new `E:\Program Files\Java\jre1.8.0_66\bin\Server`
+
+Just to be sure I repeated steps 1-4 with.
+
+5. After that go to `C:\Program Files\Java\jdk1.8.0_66\bin`
+6. Here create an folder called "Server" (without " ")
+7. Now go into the `C:\Program Files\Java\jre1.8.0_66\bin\client` folder which is in the buffer anyway.
+8. COPY all data of this folder into the new `E:\Program Files\Java\jdk1.8.0_66\bin\Server`
+
+Cool it works but there is a java.exe window with the logfile in it, will look into that.
+
+Also I reduced the memory settings in the loklak_server\bin\start.bat file as well.
+```
+START java -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
+echo "loklak server started at port 9000, open your browser at http://localhost:9000"
+```
+
+#### Setting up git on windows
+To use the git similar to how we use it on a linux terminal, Go to this (website)[https://git-scm.com/] and download the `git` for windows. Install it step by step as follows
+
+1. Run the GIT installation executable.
+2. After clicking Next you will be asked to agree to the GNU General Public License.
+3. Choose desired path `C:\Program Files\Git`
+4. On the Select Components page choose `Context Menu Entries` and leave the defaults for the others. Make sure that the `Git gui here` and `Git bash here` are selected under `Context Menu Entries`
+5. For PATH environment you can leave the “Use Git Bash only” option. Do not change this except in case you know exactly what you are doing.
+6. For line ending conversion you can leave the first option as it is recommended for Windows systems. which is 
+`Checkout windows style, commit unix style line endings`
+7. Click next and the automatic setup will complete the GIT installation with the selected options.
+
+Now head over to the `Server` folder where the source code for the Loklak server is installed, `Right click` and you'll see an option `Git bash here`, Click on that to open up a git bash prompt. In case you like to use the GUI you can use that too.
