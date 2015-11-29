@@ -27,10 +27,11 @@ Just to be sure I repeated steps 1-4 with.
 Cool it works but there is a java.exe window with the logfile in it, the START /b takes care of that.
 
 Also I reduced the memory settings in the loklak_server\bin\start.bat file as well.
+
 ```
 START /b java -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
 echo "loklak server started at port 9000, open your browser at http://localhost:9000"
-...
+```
 To bring Loklak to a graceful stop click the command prompt window once a wait, it will disappear.
 
 
