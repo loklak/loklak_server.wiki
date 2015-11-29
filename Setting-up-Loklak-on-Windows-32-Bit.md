@@ -1,9 +1,16 @@
-Cloned fresh install of a runed Loklak build from Linux box. Will provide link later on.
+### A quick way to have a loklak server.
+Copy a fresh run install of a Loklak build from Linux box and copy some Java files.
 
-Remove all Java from PC. Download java from [here](http://download.cnet.com/Java-Development-Kit-32-bit/3000-2218_4-12091.html)
+Temporary source only. (183-193 Mb download)
+7z [Here](http://loklak.mnsnet.ca/loklak_server.7z)
+Rar [Here](http://loklak.mnsnet.ca/loklak_server.rar)
+Self extracting [Here](http://loklak.mnsnet.ca/loklak_server.exe)
 
-Install Cnet.com download of java. Ignore the OS out of date messages 
-As per solution [here](http://stackoverflow.com/questions/18123144/missing-server-jvm-java-jre7-bin-server-jvm-dll)
+Remove all Java from PC using Add Remove Programs. 
+Download 32 Bit java from [here](http://download.cnet.com/Java-Development-Kit-32-bit/3000-2218_4-12091.html)
+
+Install Cnet.com download of java. I had to Ignore the OS out of date messages. 
+I Modified, As per solution for the java error. [here](http://stackoverflow.com/questions/18123144/missing-server-jvm-java-jre7-bin-server-jvm-dll)
 
 1. After that go to `C:\Program Files\Java\jre1.8.0_66\bin`
 2. Here create an folder called "Server" (without " ")
@@ -17,16 +24,22 @@ Just to be sure I repeated steps 1-4 with.
 7. Now go into the `C:\Program Files\Java\jre1.8.0_66\bin\client` folder which is in the buffer anyway.
 8. COPY all data of this folder into the new `E:\Program Files\Java\jdk1.8.0_66\bin\Server`
 
-Cool it works but there is a java.exe window with the logfile in it, will look into that.
+Cool it works but there is a java.exe window with the logfile in it, the START /b takes care of that.
 
 Also I reduced the memory settings in the loklak_server\bin\start.bat file as well.
 ```
 START /b java -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
 echo "loklak server started at port 9000, open your browser at http://localhost:9000"
-```
+...
+To bring Loklak to a graceful stop click the command prompt window once a wait, it will disappear.
 
-#### Setting up git on windows
-To use the git similar to how we use it on a linux terminal, Go to this (website)[https://git-scm.com/] and download the `git` for windows. Install it step by step as follows
+
+
+#### Installing Loklak Server on Windows.
+
+### Setting up git on windows
+To use the git similar to how we use it on a linux terminal, Go to this (website)[https://git-scm.com/downloads] and download the `git` for windows.
+Install it step by step as follows:
 
 1. Run the GIT installation executable.
 2. After clicking Next you will be asked to agree to the GNU General Public License.
