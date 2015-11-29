@@ -40,7 +40,7 @@ To bring Loklak to a graceful stop click the command prompt window once a wait, 
 #### **Installing a Loklak Server on Windows 32 bit.**
 
 ### Setting up git on windows
-To use the git similar to how we use it on a linux terminal, Go to this (website)[https://git-scm.com/downloads] and download the `git` for windows.
+To use the git similar to how we use it on a linux terminal, Go to this [website](https://git-scm.com/downloads) and download the `git` for windows.
 Install it step by step as follows:
 
 1. Run the GIT installation executable.
@@ -56,7 +56,7 @@ Now head over to the `Server` folder where the source code for the Loklak server
 
 ### Installing Apache Ant for Windows. (Need more info just a backup of what I have for advanced users)
 
-I modified this blog. (here)[https://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/]
+I modified this blog. [blog](https://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/)
 
 For Windows XP:
 To set environment variables on Windows XP.
