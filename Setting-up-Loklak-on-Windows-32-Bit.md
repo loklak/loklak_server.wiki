@@ -53,3 +53,46 @@ Install it step by step as follows:
 7. Click next and the automatic setup will complete the GIT installation with the selected options.
 
 Now head over to the `Server` folder where the source code for the Loklak server is installed, `Right click` and you'll see an option `Git bash here`, Click on that to open up a git bash prompt. In case you like to use the GUI you can use that too.
+
+### Installing Apache Ant for Windows. (Need more info just a backup of what I have for advanced users)
+
+I modified this blog. (here)[https://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/]
+
+For Windows XP:
+To set environment variables on Windows XP.
+Right click on My Computer and select Properties.
+Then go to the Advanced tab and click the Environment Variables button at the bottom.
+
+Click System Variables.
+Click New.
+```
+Variable Name JAVA_HOME
+Variable Value C:\Progra~1\Java\jdk18~1.0_6\jre
+```
+For Windows 7: (Think this is for 64 bit will try later on.)
+To set environment variables on Windows 7.
+Right click on My Computer and select Properties.
+Then go to the Advanced tab and click the Environment Variables button at the bottom.
+
+Click System Variables.
+Click New.
+```
+Variable Name JAVA_HOME
+Variable Value C:\Progra~2\Java\jdk18~1.0_6\jre
+```
+Ant is installed.
+
+(When Git source code is updated remove this please)
+Contents need to be modified of start.bat in the loklak_server/bin folder.
+Also must use task manager to end loklak or reboot. 
+Using javaw instead of java there is no command window open all the time.
+The ```md data``` was added because script stopped working on my system after I removed curl. 
+
+```
+cd ..
+md data
+START /b javaw -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
+echo "loklak server started at port 9000, open your browser at http://localhost:9000"
+```
+
+
