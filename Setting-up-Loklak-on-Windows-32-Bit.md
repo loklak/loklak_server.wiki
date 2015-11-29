@@ -15,14 +15,14 @@ I Modified, As per solution for the java error. [here](http://stackoverflow.com/
 1. After that go to `C:\Program Files\Java\jre1.8.0_66\bin`
 2. Here create an folder called "Server" (without " ")
 3. Now go into the `C:\Program Files\Java\jre1.8.0_66\bin\client` folder
-4. COPY all data of this folder into the new `E:\Program Files\Java\jre1.8.0_66\bin\Server`
+4. COPY all data of this folder into the new `C:\Program Files\Java\jre1.8.0_66\bin\Server`
 
 Just to be sure I repeated steps 1-4 with.
 
 5. After that go to `C:\Program Files\Java\jdk1.8.0_66\bin`
 6. Here create an folder called "Server" (without " ")
 7. Now go into the `C:\Program Files\Java\jre1.8.0_66\bin\client` folder which is in the buffer anyway.
-8. COPY all data of this folder into the new `E:\Program Files\Java\jdk1.8.0_66\bin\Server`
+8. COPY all data of this folder into the new `C:\Program Files\Java\jdk1.8.0_66\bin\Server`
 
 Cool it works but there is a java.exe window with the logfile in it, the START /b takes care of that.
 
