@@ -36,7 +36,8 @@ To bring Loklak to a graceful stop click the command prompt window once a wait, 
 
 
 
-#### Installing Loklak Server on Windows.
+
+#### **Installing a Loklak Server on Windows 32 bit.**
 
 ### Setting up git on windows
 To use the git similar to how we use it on a linux terminal, Go to this (website)[https://git-scm.com/downloads] and download the `git` for windows.
