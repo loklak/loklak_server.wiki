@@ -50,7 +50,7 @@ Install it step by step as follows:
 2. After clicking Next on the welcome screen you will be asked to agree to the GNU General Public License.
 3. Choose desired path `C:\Program Files\Git`
 4. On the Select Components page choose `Context Menu Entries` and leave the defaults for the others. Make sure that the `Git gui here` and `Git bash here` are selected under `Context Menu Entries`
-5. For PATH environment you select `Use Git from the windows command prompt` option, this is needed for the automatic update to run.
+5. For PATH environment you select `Use Git from the windows command prompt` option, this is needed for the automatic update on your loklak server to run later on if you decide to keep it.
 6. For line ending conversion Select `Checkout As-Is commit Unix-style Line endings` option 
 7. Click next and the automatic setup will complete the GIT installation with the selected options.
 
@@ -99,6 +99,8 @@ Type `start.bat` enter then wait for your browser to open you own Loklak Server 
 
 
 # Workarounds
+If you have you loklak server from 1 of the zip files and want to contiune using it after completing the `Git` and `Ant` install simply run upgrade.sh from a command window to update to the latest loklak server version. You must then run start.bat to restart your loklak server. 
+
 In the folder `c:\loklak_server\bin` there is a `start a BAT file` create a shortcut to desktop and double click `once` after PC starts. 
 
 At the moment there are no shutdown controls for a loklak server.
@@ -107,7 +109,7 @@ You must use task manager end task on javaw.exe to stop your `loklak server`, re
   
 When using Loklak if you hit enter on a search a `JSON` page will open to get the URL.
 If you want a RSS Feed you must click the `Green Button` and you will be able to copy the URL into your RSS Reader.
- 
+
 # End of Workarounds
 
 Must be Moved later on after testing.
