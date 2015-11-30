@@ -50,12 +50,12 @@ Install it step by step as follows:
 2. After clicking Next on the welcome screen you will be asked to agree to the GNU General Public License.
 3. Choose desired path `C:\Program Files\Git`
 4. On the Select Components page choose `Context Menu Entries` and leave the defaults for the others. Make sure that the `Git gui here` and `Git bash here` are selected under `Context Menu Entries`
-5. For PATH environment you select “Use Git from the windows command prompt” option, this is needed for the automatic update to run.
+5. For PATH environment you select `Use Git from the windows command prompt` option, this is needed for the automatic update to run.
 6. For line ending conversion Select `Checkout As-Is commit Unix-style Line endings` option 
 7. Click next and the automatic setup will complete the GIT installation with the selected options.
 
-You can test out Git out in a command window if you wish and you did not download one and expand 1 of the zip files. You can also use Git clone your loklak server in to a new folder.
-You need a command window `Start Run` then type `cmd` and ok a black window will open in that type `cd\` then enter this should take you to `c:\` then type `git clone https://github.com/loklak/loklak_server.git` wait for it to finsh. You can build/compile the Loklak server yet without `Apache Ant` see below.
+You can test out Git out in a command window if you wish and you did not download one and expand 1 of the zip files. 
+You need a command window `Start Run` then type `cmd` and ok a black window will open in that type `cd\` then enter this should take you to `c:\` then type `git clone https://github.com/loklak/loklak_server.git` wait for it to finsh. You `can not` build/compile the Loklak server yet without `Apache Ant` see below.
 
 
 ### Installing Apache Ant for Windows. (Need more info just a backup of what I have for advanced users)
@@ -82,7 +82,7 @@ Variable Value `C:\Progra~1\Java\jdk18~1.0_6\jre`
 ```
 
 Edit Varible `Path` and add `;c:\ant\bin;C:\Progra~1\Java\jdk18~1.0_6\jre\bin` to the end of the line.
-Click Ok 3 times and Ant is now installed you are ready to build a loklak server.
+Click Ok 3 times and Ant is now installed you are ready to **build a loklak server.**
 
 # Final steps.
 You need open a command window `Start Run` then type `cmd` and ok a black window will open in that type `cd\` then enter this should take you to `c:\` then type `git clone https://github.com/loklak/loklak_server.git` wait for it to finsh then type `cd loklak_server` then type `ant` when ant has finished type `cd bin`.
@@ -93,16 +93,22 @@ md data
 START /b javaw -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
 echo "loklak server started at port 9000, open your browser at http://localhost:9000"
 ```
-Save changes 
-Type `start.bat` enter and 
+Save changes. 
+Type `start.bat` enter then wait for your browser to open you own Loklak Server with the address of `http://localhost:9000` also bookmark this for when you close your internet browser.
+# Installed Finshed and running.
 
 
+# Workarounds
+In the folder `c:\loklak_server\bin` there is a `start a BAT file` create a shortcut to desktop and double click `once` after PC starts. 
 
-The ```md data``` was added because script stopped working on my system after I removed curl. 
-
-In the folder `c:\loklak_server\bin` there is a start a BAT file right click and select edit and modify the contents to match below.
-Also must use task manager to end loklak or reboot. 
-Using javaw instead of java there is no command window open all the time.
+At the moment there are no shutdown controls for a loklak server.
+By using `javaw` in `start.bat` in place of `java` there is no command window open anymore.
+You must use task manager end task on javaw.exe to stop your `loklak server`, reboot or shutdown. 
+  
+When using Loklak if you hit enter on a search a `JSON` page will open to get the URL.
+If you want a RSS Feed you must click the `Green Button` and you will be able to copy the URL into your RSS Reader.
+ 
+# End of Workarounds
 
 Must be Moved later on after testing.
 For Windows 7: (Think this is for 64 bit will try later on.)
