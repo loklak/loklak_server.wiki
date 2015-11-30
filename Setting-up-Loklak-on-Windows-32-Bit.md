@@ -58,7 +58,7 @@ You can test out Git out in a command window if you wish and you did not downloa
 You need a command window `Start Run` then type `cmd` and ok a black window will open in that type `cd\` then enter this should take you to `c:\` then type `git clone https://github.com/loklak/loklak_server.git` wait for it to finsh. You `can not` build/compile the Loklak server yet without `Apache Ant` see below.
 
 
-### Installing Apache Ant for Windows. (Need more info just a backup of what I have for advanced users)
+### Installing Apache Ant for Windows.
 
 I modified this blog. [blog](https://www.nczonline.net/blog/2012/04/12/how-to-install-apache-ant-on-windows/)
 
