@@ -84,7 +84,7 @@ Variable Value `C:\Progra~1\Java\jdk18~1.0_6\jre`
 Edit Varible `Path` and add `;c:\ant\bin;C:\Progra~1\Java\jdk18~1.0_6\jre\bin` to the end of the line.
 Click Ok 3 times and Ant is now installed you are ready to **build a loklak server.**
 
-# Final steps.
+### Final steps.
 You need open a command window `Start Run` then type `cmd` and ok a black window will open in that type `cd\` then enter this should take you to `c:\` then type `git clone https://github.com/loklak/loklak_server.git` wait for it to finsh then type `cd loklak_server` then type `ant` when ant has finished type `cd bin`.
 You must modify `start.bat` in the loklak_server/bin folder by typing `edit start.bat`
 ```
@@ -95,7 +95,7 @@ echo "loklak server started at port 9000, open your browser at http://localhost:
 ```
 Save changes. 
 Type `start.bat` enter then wait for your browser to open you own Loklak Server with the address of `http://localhost:9000` also bookmark this for when you close your internet browser.
-# Installed Finshed and running.
+### Installed Finshed and running.
 
 
 # Workarounds
