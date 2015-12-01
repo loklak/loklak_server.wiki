@@ -49,6 +49,7 @@ Install it step by step as follows:
 1. Run the GIT installation executable.
 2. After clicking Next on the welcome screen you will be asked to agree to the GNU General Public License.
 3. Choose desired path `C:\Program Files\Git`
+3.A Windows 7 install use recommended path. (Not sure yet but it works.)
 4. On the Select Components page choose `Context Menu Entries` and leave the defaults for the others. Make sure that the `Git gui here` and `Git bash here` are selected under `Context Menu Entries`
 5. For PATH environment you select `Use Git from the windows command prompt` option, this is needed for the automatic update on your loklak server to run later on if you decide to keep it.
 6. For line ending conversion Select `Checkout As-Is commit Unix-style Line endings` option 
@@ -81,8 +82,15 @@ Variable Name `JAVA_HOME`
 Variable Value `C:\Progra~1\Java\jdk18~1.0_6\jre`
 ```
 
-Edit Varible `Path` and add `;c:\ant\bin;C:\Progra~1\Java\jdk18~1.0_6\jre\bin` to the end of the line.
-Click Ok 3 times and Ant is now installed you are ready to **build a loklak server.**
+Windows 7: Repeat Windows XP To set environment variables and copy tools.jar.
+ 
+Copy the file `tools.jar` in `C:\Program Files\Java\jdk1.8.0_66\lib\`
+to `C:\Program Files\Java\jre1.8.0_66\lib`
+
+(I will look into that later and see why the path problem is.)
+
+Edit Variable `Path` and add `;c:\ant\bin;C:\Progra~1\Java\jdk18~1.0_6\jre\bin` to the end of the line.
+Click OK 3 times and Ant is now installed you are ready to **build a loklak server.**
 
 ### Final steps.
 You need open a command window `Start Run` then type `cmd` and ok a black window will open in that type `cd\` then enter this should take you to `c:\` then type `git clone https://github.com/loklak/loklak_server.git` wait for it to finsh then type `cd loklak_server` then type `ant` when ant has finished type `cd bin`.
@@ -93,12 +101,14 @@ md data
 START /b javaw -Xmx1G -Xms1G -server -XX:+AggressiveOpts -XX:NewSize=512M -cp "classes;lib/*" org.loklak.LoklakServer >> data/loklak.log 2>&1 & echo $! > data/loklak.pid
 echo "loklak server started at port 9000, open your browser at http://localhost:9000"
 ```
-Save changes. 
-Type `start.bat` enter then wait for your browser to open you own Loklak Server with the address of `http://localhost:9000` also bookmark this for when you close your internet browser.
+Save changes and exit.
+ 
+Type `start.bat` enter then wait for your browser to open you own Loklak Server with the address of `http://localhost:9000` also bookmark this for when you close your internet browser and reopen it again.
+
 ### Installed Finshed and running.
 
 
-# Workarounds
+### Workarounds
 If you have you loklak server from 1 of the zip files and want to contiune using it after completing the `Git` and `Ant` install simply run upgrade.sh from a command window to update to the latest loklak server version. You must then run start.bat to restart your loklak server. 
 
 In the folder `c:\loklak_server\bin` there is a `start a BAT file` create a shortcut to desktop and double click `once` after PC starts. 
@@ -110,7 +120,7 @@ You must use task manager end task on javaw.exe to stop your `loklak server`, re
 When using Loklak if you hit enter on a search a `JSON` page will open to get the URL.
 If you want a RSS Feed you must click the `Green Button` and you will be able to copy the URL into your RSS Reader.
 
-# End of Workarounds
+### End of Workarounds
 
 Must be Moved later on after testing.
 For Windows 7: (Think this is for 64 bit will try later on.)
