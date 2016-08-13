@@ -82,6 +82,13 @@ Variable Name `JAVA_HOME`
 Variable Value `C:\Progra~1\Java\jdk18~1.0_6\jre`
 ```
 
+To fix Ant compile also set this.
+Click New.
+```
+Variable Name JAVA_TOOL_OPTIONS
+Variable Value '-Dfile.encoding=UTF-8'
+```
+
 Windows 7: Repeat Windows XP To set environment variables and copy tools.jar.
  
 Copy the file `tools.jar` in `C:\Program Files\Java\jdk1.8.0_66\lib\`
