@@ -1,6 +1,6 @@
 | Server  | Google Cloud URL  |
 |---|---|
-| [SarishiNoHara](https://github.com/SarishiNoHara)  |   |
+| [SarishiNoHara](https://github.com/SarishiNoHara)  | http://104.155.158.91/  |
 | [djmgit](https://github.com/djmgit)  | http://104.198.183.176/  |
 | [kavithaenair](https://github.com/kavithaenair)  |   |
 | [vibhcool](https://github.com/vibhcool)  |   |
