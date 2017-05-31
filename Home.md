@@ -6,7 +6,7 @@
 | [vibhcool](https://github.com/vibhcool)  | http://35.186.171.146/ |
 | [Achint08](https://github.com/Achint08)  |  http://35.184.142.197/ |
 | [hemantjadon](https://github.com/hemantjadon)  |   |
-| [singhpratyush](https://github.com/singhpratyush)  | http://104.154.24.48/   |
+| [singhpratyush](https://github.com/singhpratyush)  | http://104.198.194.172/   |
 | [SKrPl](https://github.com/SKrPl)  |   |
 
 
