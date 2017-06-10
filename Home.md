@@ -7,7 +7,7 @@
 | [Achint08](https://github.com/Achint08)  |  http://104.154.218.68/ |
 | [hemantjadon](https://github.com/hemantjadon)  | http://35.184.48.198/ |
 | [singhpratyush](https://github.com/singhpratyush)  | http://104.155.128.59/   |
-| [SKrPl](https://github.com/SKrPl)  | http://35.188.204.152/   |
+| [SKrPl](https://github.com/SKrPl)  | http://23.251.145.220/   |
 
 
 
