@@ -2,7 +2,7 @@
 |---|---|---|
 | [SarishiNoHara](https://github.com/SarishiNoHara)  | http://104.155.158.91/  |   |
 | [djmgit](https://github.com/djmgit)  | http://130.211.215.119/  | http://173.193.111.132:32302/  |
-| [kavithaenair](https://github.com/kavithaenair)  | http://104.154.92.81  |   |
+| [kavithaenair](https://github.com/kavithaenair)  | http://104.154.92.81/  |   |
 | [vibhcool](https://github.com/vibhcool)  | http://35.189.72.192/ |   |
 | [Achint08](https://github.com/Achint08)  |  http://35.184.58.53/ |   |
 | [hemantjadon](https://github.com/hemantjadon)  |  http://104.197.150.255/ |   |
