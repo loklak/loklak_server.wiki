@@ -1,6 +1,6 @@
 | Server  | Google Cloud URL  | Bluemix  |
 |---|---|---|
-| [SarishiNoHara](https://github.com/SarishiNoHara)  | http://104.155.158.91/  |   |
+| [SarishiNoHara](https://github.com/SarishiNoHara)  | http://104.197.169.235/  |   |
 | [djmgit](https://github.com/djmgit)  | http://35.184.157.110/  | http://184.172.247.99:32349/  |
 | [kavithaenair](https://github.com/kavithaenair)  | http://146.148.52.205/  |   |
 | [vibhcool](https://github.com/vibhcool)  | http://35.189.72.192/ |   |
