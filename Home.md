@@ -6,7 +6,7 @@
 | [vibhcool](https://github.com/vibhcool)  | http://35.189.93.42/ | https://cloud-main.eu-gb.mybluemix.net/  |
 | [Achint08](https://github.com/Achint08)  |  http://35.192.13.90/ |   |
 | [hemantjadon](https://github.com/hemantjadon)  |  http://130.211.208.2/ |   |
-| [singhpratyush](https://github.com/singhpratyush)  | http://104.154.16.201/ |   |
+| [singhpratyush](https://github.com/singhpratyush)  | http://104.154.169.159/ |   |
 | [SKrPl](https://github.com/SKrPl)  | http://104.197.98.9/   |   |
 
 
